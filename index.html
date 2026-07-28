@@ -3,374 +3,171 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
-}
-
-body{
-    background:#0f172a;
-    color:white;
-    line-height:1.6;
-}
-
-.hero{
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    padding:30px;
-}
-
-.logo{
-    width:280px;
-    max-width:90%;
-    margin-bottom:30px;
-}
-
-h1{
-    font-size:3rem;
-    margin-bottom:10px;
-}
-
-.tagline{
-    font-size:1.2rem;
-    color:#cbd5e1;
-    margin-bottom:20px;
-}
-
-.notice{
-    background:#1e293b;
-    padding:20px;
-    border-radius:12px;
-    max-width:850px;
-    margin:20px auto;
-}
-
-.buttons{
-    margin-top:25px;
-}
-
-.btn{
-    display:inline-block;
-    padding:15px 28px;
-    margin:10px;
-    border-radius:8px;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.whatsapp{
-    background:#25D366;
-    color:white;
-}
-
-.email{
-    background:#f59e0b;
-    color:white;
-}
-
-.section{
-    max-width:1200px;
-    margin:auto;
-    padding:70px 20px;
-}
-
-.section h2{
-    text-align:center;
-    margin-bottom:30px;
-}
-
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
-
-.card{
-    background:#1e293b;
-    padding:25px;
-    border-radius:12px;
-}
-
-.card h3{
-    margin-bottom:10px;
-}
-
-.about{
-    background:#111827;
-    border-radius:12px;
-    padding:30px;
-    text-align:center;
-}
-
-form{
-    max-width:750px;
-    margin:0 auto;
-    display:flex;
-    flex-direction:column;
-    gap:15px;
-}
-
-input,
-select,
-textarea{
-    padding:15px;
-    border:none;
-    border-radius:8px;
-    font-size:16px;
-}
-
-textarea{
-    min-height:150px;
-    resize:vertical;
-}
-
-button{
-    background:#25D366;
-    color:white;
-    border:none;
-    padding:15px;
-    font-size:16px;
-    font-weight:bold;
-    border-radius:8px;
-    cursor:pointer;
-}
-
-button:hover{
-    opacity:0.9;
-}
-
-footer{
-    text-align:center;
-    padding:40px 20px;
-    background:#020617;
-}
-
-.footer-contact{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:35px;
-    margin-bottom:15px;
-}
-
-.contact-link{
-    color:white;
-    text-decoration:none;
-    font-weight:600;
-}
-
-.whatsapp-link{
-    color:#25D366;
-    text-decoration:none;
-    font-weight:600;
-}
-
-.footer-text{
-    color:#cbd5e1;
-    font-size:15px;
-}
-
-</style>
+<title>Pineapple Automation — Custom SPM &amp; Industrial Automation</title>
+<meta name="description" content="Pineapple Automation designs and builds custom Special Purpose Machines, industrial automation systems, fixtures and CAD engineering solutions.">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-<section class="hero">
+<nav class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/icon-white.png" alt="Pineapple Automation logo" class="logo-mark">
+      PINEAPPLE AUTOMATION
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">[ MENU ]</button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-<img src="pineapple-logo.png" alt="Pineapple Automation Logo" class="logo">
+<header class="hero">
+  <div class="container">
+    <span class="hero-eyebrow mono">SPM Manufacturing &amp; Industrial Automation</span>
+    <h1>We engineer the machines<br>that build everything else.</h1>
+    <p class="lede">Pineapple Automation designs and manufactures custom Special Purpose Machines, automation systems and precision fixtures — from first concept sketch to a machine running on your shop floor.</p>
+    <div class="hero-actions">
+      <a href="contact.html" class="btn btn-primary">Start a project →</a>
+      <a href="services.html" class="btn btn-ghost">View capabilities</a>
+    </div>
+  </div>
+</header>
 
-<p class="tagline">
-Engineering Innovation • Industrial Automation • Custom Machine Solutions
-</p>
-
-<div class="notice">
-
-<h3>🚧 Website Under Construction</h3>
-
-<br>
-
-<p>
-Our full website is currently being developed.
-For quotations, project discussions, engineering consultancy, machine design,
-industrial automation, fixture development and manufacturing inquiries,
-please contact us directly using the options below.
-</p>
-
-</div>
-
-<div class="buttons">
-
-<a class="btn whatsapp"
-href="https://wa.me/919712210014"
-target="_blank">
-WhatsApp Us
-</a>
-
-<a class="btn email"
-href="mailto:info@pineappleauto.in">
-Email Us
-</a>
-
-</div>
-
+<section>
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat"><span class="num">50+</span><span class="mono label">Machines delivered</span></div>
+      <div class="stat"><span class="num">10+</span><span class="mono label">Years in industry</span></div>
+      <div class="stat"><span class="num">30+</span><span class="mono label">Clients served</span></div>
+      <div class="stat"><span class="num">100%</span><span class="mono label">In-house engineering</span></div>
+    </div>
+  </div>
 </section>
 
-<section class="section">
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="mono">What we build</span>
+        <h2>Capabilities</h2>
+      </div>
+      <p>Six core disciplines, applied together on every project — from a single fixture to a full production line.</p>
+    </div>
 
-<h2>Our Services</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>⚙️ SPM Manufacturing</h3>
-<p>Custom Special Purpose Machines for industrial applications.</p>
-</div>
-
-<div class="card">
-<h3>🤖 Industrial Automation</h3>
-<p>Automation solutions to improve productivity and efficiency.</p>
-</div>
-
-<div class="card">
-<h3>📐 CAD Engineering</h3>
-<p>3D CAD modelling and manufacturing drawings.</p>
-</div>
-
-<div class="card">
-<h3>🔧 Fixture Design</h3>
-<p>Welding, assembly and production fixtures.</p>
-</div>
-
-<div class="card">
-<h3>🏭 Machine Development</h3>
-<p>Custom machine design and manufacturing solutions.</p>
-</div>
-
-<div class="card">
-<h3>📋 Engineering Consultancy</h3>
-<p>Concept development and technical guidance.</p>
-</div>
-
-</div>
-
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <span class="icon-mark">⚙️</span>
+        <h3>SPM Manufacturing</h3>
+        <p>Custom Special Purpose Machines engineered around your part, your process and your throughput target.</p>
+      </div>
+      <div class="card reveal">
+        <span class="icon-mark">🤖</span>
+        <h3>Industrial Automation</h3>
+        <p>Automation solutions that cut cycle time and variability, and raise productivity on the shop floor.</p>
+      </div>
+      <div class="card reveal">
+        <span class="icon-mark">📐</span>
+        <h3>CAD Engineering</h3>
+        <p>3D CAD modelling and detailed manufacturing drawings, built for the realities of your production floor.</p>
+      </div>
+      <div class="card reveal">
+        <span class="icon-mark">🔧</span>
+        <h3>Fixture Design</h3>
+        <p>Welding, assembly and production fixtures designed for repeatability, speed and operator safety.</p>
+      </div>
+      <div class="card reveal">
+        <span class="icon-mark">🏭</span>
+        <h3>Machine Development</h3>
+        <p>Custom machine design and manufacturing, from first sketch through commissioning on your line.</p>
+      </div>
+      <div class="card reveal">
+        <span class="icon-mark">📋</span>
+        <h3>Engineering Consultancy</h3>
+        <p>Concept development and technical guidance to de-risk automation decisions before you commit capital.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section">
-
-<div class="about">
-
-<h2>About Pineapple Automation</h2>
-
-<p>
-Pineapple Automation provides engineering, automation and custom machine
-development solutions for manufacturing industries. We specialize in
-designing innovative systems that improve productivity, quality and
-operational efficiency.
-</p>
-
-</div>
-
+<section>
+  <div class="container">
+    <div class="dim-line"><span class="tick">01 — CONCEPT</span></div>
+    <div class="section-head">
+      <div>
+        <span class="mono">How we work</span>
+        <h2>Concept to commissioning</h2>
+      </div>
+    </div>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <span class="tag">STEP 01</span>
+        <h3>Understand the part</h3>
+        <p>We study your product, tolerances and takt time before drawing a single line.</p>
+      </div>
+      <div class="card reveal">
+        <span class="tag">STEP 02</span>
+        <h3>Design &amp; simulate</h3>
+        <p>Full 3D CAD design, DFM review, and simulation to catch problems before they're cut in steel.</p>
+      </div>
+      <div class="card reveal">
+        <span class="tag">STEP 03</span>
+        <h3>Build &amp; commission</h3>
+        <p>In-house build, testing and on-site commissioning, with documentation handed over on completion.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section">
-
-<h2>Send Us an Inquiry</h2>
-
-<form action="https://formsubmit.co/info@pineappleauto.in" method="POST">
-
-<input
-type="text"
-name="name"
-placeholder="Your Name"
-pattern="[A-Za-z ]{3,50}"
-title="Please enter a valid name"
-required>
-
-<input
-type="text"
-name="company"
-placeholder="Company Name">
-
-<input
-type="email"
-name="email"
-placeholder="Email Address"
-required>
-
-<input
-type="tel"
-name="phone"
-placeholder="Mobile Number"
-pattern="^(\+91)?[6-9][0-9]{9}$"
-title="Enter a valid Indian mobile number"
-required>
-<small style="color:#cbd5e1;">
-We will only use your contact details to respond to your inquiry.
-</small>
-
-<select name="service">
-
-<option value="">Select Service</option>
-<option>SPM Manufacturing</option>
-<option>Industrial Automation</option>
-<option>Fixture Design</option>
-<option>CAD Engineering</option>
-<option>Machine Development</option>
-<option>Engineering Consultancy</option>
-<option>Other</option>
-
-</select>
-
-<textarea
-name="message"
-placeholder="Describe your requirement or project..."
-required></textarea>
-
-<button type="submit">
-Send Inquiry
-</button>
-
-</form>
-
+<section class="cta-band">
+  <div class="container">
+    <span class="mono text-amber">Let's talk about your line</span>
+    <h2>Have a process that needs automating?</h2>
+    <p>Tell us about your part, your volumes, and your constraints — we'll tell you what's possible.</p>
+    <div class="hero-actions">
+      <a href="contact.html" class="btn btn-primary">Get in touch →</a>
+    </div>
+  </div>
 </section>
 
 <footer>
-
-<div class="footer-contact">
-
-<a class="contact-link" href="tel:+919712210014">
-📞 +91 97122 10014
-</a>
-
-<a class="whatsapp-link"
-href="https://wa.me/919712210014"
-target="_blank">
-💬 WhatsApp
-</a>
-
-<a class="contact-link"
-href="mailto:info@pineappleauto.in">
-📧 info@pineappleauto.in
-</a>
-
-</div>
-
-<p class="footer-text">
-🌍 Available Virtually Worldwide • Let's Connect and Explore
-</p>
-
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand mb-1">
+          <img src="assets/icon-white.png" alt="" class="logo-mark">
+          PINEAPPLE AUTOMATION
+        </a>
+        <p>Custom SPM manufacturing, industrial automation and precision engineering for modern production floors.</p>
+      </div>
+      <div>
+        <h4 class="mono">Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mono">Contact</h4>
+        <ul>
+          <li><a href="mailto:info@pineappleautomation.com">info@pineappleautomation.com</a></li>
+          <li>Your City, Country</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PINEAPPLE AUTOMATION</span>
+      <span>BUILT FOR PRECISION</span>
+    </div>
+  </div>
 </footer>
 
+<script src="js/script.js"></script>
 </body>
 </html>
