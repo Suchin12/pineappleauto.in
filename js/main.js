@@ -18,16 +18,37 @@ $$('main section[id]').forEach(s=>navObs.observe(s));
 const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.12});
 const reveal=()=>$$('.rv:not(.in)').forEach(n=>rv.observe(n));
 
+
+const G=(x,y,r,rev)=>`<g class="spin${rev?' r':''}" style="transform-origin:${x}px ${y}px"><circle class="t" cx="${x}" cy="${y}" r="${r}" stroke-dasharray="${(r*0.5).toFixed(1)} ${(r*0.5).toFixed(1)}"/><circle cx="${x}" cy="${y}" r="${r-8}"/><circle cx="${x}" cy="${y}" r="4"/></g>`;
+const SV_=b=>`<svg viewBox="0 0 120 80" class="px" aria-hidden="true">${b}</svg>`;
+const ICON={
+ spm:SV_('<path d="M28 72V10h64v62M18 72h84"/><g class="ud"><rect x="50" y="14" width="20" height="28"/><path d="M45 42h30"/></g><rect x="46" y="60" width="28" height="12"/>'),
+ auto:SV_('<path d="M28 72h44"/><g class="a1" style="transform-origin:50px 72px"><path d="M50 72V34"/><circle cx="50" cy="34" r="4"/><g class="a2" style="transform-origin:50px 34px"><path d="M50 34L90 26"/><path d="M90 26v14M83 40h14"/></g></g>'),
+ cad:SV_('<path d="M60 8l32 18v32L60 76 28 58V26z"/><path class="dash" d="M60 42L28 26M60 42l32-16M60 42v34"/><circle class="pulse" cx="60" cy="42" r="3"/><path class="dm" d="M20 80h80"/>'),
+ fix:SV_('<path d="M14 72h92"/><rect x="34" y="56" width="44" height="16"/><path d="M96 72V24H64"/><g class="ud2"><path d="M64 24v26M56 50h16"/></g>'),
+ mach:SV_(G(42,38,20)+G(80,52,13,1)+'<path class="dash" d="M10 76h100"/>'),
+ cons:SV_('<path class="dash" d="M26 56L60 22l34 34"/><circle cx="26" cy="56" r="8"/><circle cx="60" cy="22" r="8"/><circle cx="94" cy="56" r="8"/><path d="M56 22l3 3 6-6"/><circle class="pulse" cx="60" cy="60" r="3"/>')};
+const HERO=`<svg viewBox="0 0 480 360" role="img" aria-label="Animated robotic arm on a conveyor line"><defs><radialGradient id="gl"><stop offset="0" stop-color="#2583FF" stop-opacity=".3"/><stop offset="1" stop-color="#2583FF" stop-opacity="0"/></radialGradient></defs>
+<circle cx="240" cy="170" r="170" fill="url(#gl)"/><g class="px">${G(96,96,34)}<path class="dm" d="M40 150h112M96 40v112"/>
+<path d="M40 312h400M40 326h400"/><path class="dash" d="M40 319h400"/>
+<g class="bx"><rect x="30" y="278" width="40" height="34"/><path d="M30 290h40"/></g><g class="bx" style="animation-delay:-2.4s"><rect x="30" y="278" width="40" height="34"/><path d="M30 290h40"/></g><g class="bx" style="animation-delay:-4.8s"><rect x="30" y="278" width="40" height="34"/><path d="M30 290h40"/></g>
+<path d="M290 312h70M305 312v-20h40v20"/><g class="a1" style="transform-origin:325px 292px"><path d="M325 292V190"/><circle cx="325" cy="190" r="7"/><g class="a2" style="transform-origin:325px 190px"><path d="M325 190L215 168"/><path d="M215 168v34M203 202h24"/></g></g>
+<path class="dm" d="M380 190h60M380 312h60M430 190v122"/><text x="388" y="258" fill="#A7B3C5" font-size="11" stroke="none" font-family="monospace">H 122</text></g></svg>`;
+const IC={'Special Purpose Machines':'spm','Automation Systems':'auto','Fixtures and Tooling':'fix','CAD Models':'cad','Machine Development':'mach'};
+$('#art').innerHTML=HERO;$$('#about .bp').forEach(b=>b.innerHTML=ICON[b.dataset.i]);
+$$('#services .bp').forEach((b,i)=>b.innerHTML=ICON[['spm','auto','cad','fix','mach','cons'][i]]+'<span>0'+(i+1)+'</span>');
+addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&innerWidth>900)$('#art').style.transform=`translate(${(e.clientX/innerWidth-.5)*-14}px,${(e.clientY/innerHeight-.5)*-10}px)`},{passive:true});
 /* ---------- Static content rendered from data ---------- */
 const SOL=[['Production automation','Automating repetitive production steps to reduce manual dependency.'],['Assembly automation','Press-fit, fastening, insertion and sub-assembly stations.'],['Material handling','Feeding, transfer, loading and unloading systems.'],['Inspection & testing','Gauging, vision and functional checking stations.'],['Custom machine development','Machines built for processes that standard equipment cannot cover.'],['Production fixtures','Locating, clamping and checking fixtures for repeatable operations.'],['Process improvement','Reviewing a manufacturing process to identify where engineering can help.']];
 SOL.forEach(([t,d])=>{const c=mk($('#solgrid'),'div','sol rv');mk(c,'h3','',t);mk(c,'p','',d)});
 const WHY=[['Application-focused engineering','Each solution starts from your part and process.'],['Customised machine solutions','Equipment specified around your requirement.'],['Technical design capability','CAD modelling and detailed engineering design.'],['Manufacturing-oriented thinking','Designs that consider build, assembly and maintenance.'],['Productivity and efficiency focus','Solutions aimed at your improvement objective.'],['Project-specific support','Engineering input matched to the scope of your project.']];
 WHY.forEach(([t,d],i)=>{const c=mk($('#whygrid'),'div','card rv');const b=mk(c,'div','in');mk(b,'h3','',t);mk(b,'p','',d)});
 const PROC=[['Requirement Understanding','Part, process, volumes and constraints.'],['Concept Development','Options and a proposed approach.'],['Engineering Design','3D models and manufacturing drawings.'],['Development & Manufacturing','Fabrication, sourcing and assembly.'],['Testing & Validation','Trials against the agreed requirement.'],['Project Handover','Delivery with documentation and support.']];
-PROC.forEach(([t,d],i)=>{const s=mk($('#proc'),'div','step');mk(s,'div','n','0'+(i+1));mk(s,'h3','',t);mk(s,'p','',d)});
+PROC.forEach(([t,d],i)=>{const s=mk($('#proc'),'div','step');s.style.setProperty('--d',(i*.35)+'s');mk(s,'div','n','0'+(i+1));mk(s,'h3','',t);mk(s,'p','',d)});
 const PJ=[['Special Purpose Machines','SPM concept A','Placeholder for a dedicated machine project.'],['Special Purpose Machines','SPM concept B','Placeholder for a second machine project.'],['Automation Systems','Assembly station','Placeholder for an automation system.'],['Fixtures and Tooling','Welding fixture','Placeholder for a fixture project.'],['CAD Models','Assembly model','Placeholder for a 3D CAD render.'],['Machine Development','Custom machine','Placeholder for a machine development project.']];
 const cats=['All',...new Set(PJ.map(p=>p[0]))],dlg=$('#dlg');
-const drawP=cat=>{const g=$('#pgrid');g.innerHTML='';PJ.filter(p=>cat==='All'||p[0]===cat).forEach(([c,t,d])=>{const b=mk(g,'button','pj');b.type='button';mk(b,'div','bp');const i=mk(b,'div','in');mk(i,'small','',c);mk(i,'h3','',t);mk(i,'p','',d);
+const drawP=cat=>{const g=$('#pgrid');g.innerHTML='';PJ.filter(p=>cat==='All'||p[0]===cat).forEach(([c,t,d])=>{const b=mk(g,'button','pj');b.type='button';mk(b,'div','bp').innerHTML=ICON[IC[c]];const i=mk(b,'div','in');mk(i,'small','',c);mk(i,'h3','',t);mk(i,'p','',d);
  b.onclick=()=>{$('#d-c').textContent=c;$('#d-t').textContent=t;$('#d-d').textContent=d;$('#d-q').dataset.svc='';dlg.showModal()}})};
 cats.forEach((c,i)=>{const b=mk($('#filters'),'button',i?'':'on',c);b.type='button';b.onclick=()=>{$$('#filters button').forEach(x=>x.classList.toggle('on',x===b));drawP(c)}});
 drawP('All');$('#d-x').onclick=()=>dlg.close();$('#d-q').onclick=()=>dlg.close();
