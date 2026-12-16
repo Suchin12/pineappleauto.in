@@ -3,589 +3,140 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Pineapple Automation | Industrial Automation & Engineering</title>
-
-<meta name="description" content="Pineapple Automation provides Special Purpose Machines, Industrial Automation, Fixture Design, CAD Engineering and custom machine development solutions.">
-
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    background:#0f172a;
-    color:white;
-    line-height:1.6;
-}
-
-/* HERO */
-
-.hero{
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    padding:40px 20px;
-}
-
-.logo{
-    width:280px;
-    max-width:85%;
-    margin-bottom:30px;
-}
-
-h1{
-    font-size:clamp(2.2rem,6vw,4rem);
-    margin-bottom:12px;
-}
-
-.tagline{
-    font-size:clamp(1rem,2.5vw,1.3rem);
-    color:#cbd5e1;
-    margin-bottom:25px;
-}
-
-.notice{
-    background:#1e293b;
-    padding:25px;
-    border-radius:14px;
-    max-width:850px;
-    margin:20px auto;
-    border:1px solid #334155;
-}
-
-.notice h3{
-    font-size:1.3rem;
-}
-
-/* BUTTONS */
-
-.buttons{
-    margin-top:20px;
-}
-
-.btn{
-    display:inline-block;
-    padding:14px 28px;
-    margin:8px;
-    border-radius:8px;
-    text-decoration:none;
-    font-weight:bold;
-    transition:0.2s;
-}
-
-.btn:hover{
-    transform:translateY(-2px);
-    opacity:0.9;
-}
-
-.whatsapp{
-    background:#25D366;
-    color:white;
-}
-
-.email{
-    background:#f59e0b;
-    color:white;
-}
-
-/* SECTIONS */
-
-.section{
-    max-width:1200px;
-    margin:auto;
-    padding:80px 20px;
-}
-
-.section h2{
-    text-align:center;
-    font-size:2rem;
-    margin-bottom:40px;
-}
-
-/* SERVICES */
-
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
-
-.card{
-    background:#1e293b;
-    padding:28px;
-    border-radius:14px;
-    border:1px solid #334155;
-    transition:0.2s;
-}
-
-.card:hover{
-    transform:translateY(-5px);
-}
-
-.card h3{
-    margin-bottom:12px;
-    font-size:1.2rem;
-}
-
-.card p{
-    color:#cbd5e1;
-}
-
-/* ABOUT */
-
-.about{
-    background:#111827;
-    border-radius:14px;
-    padding:35px;
-    text-align:center;
-    border:1px solid #334155;
-}
-
-.about p{
-    color:#cbd5e1;
-    max-width:900px;
-    margin:auto;
-}
-
-/* FORM */
-
-form{
-    max-width:750px;
-    margin:0 auto;
-    display:flex;
-    flex-direction:column;
-    gap:15px;
-}
-
-input,
-select,
-textarea{
-    width:100%;
-    padding:15px;
-    border:none;
-    border-radius:8px;
-    font-size:16px;
-    background:white;
-    color:#111827;
-}
-
-textarea{
-    min-height:150px;
-    resize:vertical;
-}
-
-input:focus,
-select:focus,
-textarea:focus{
-    outline:2px solid #25D366;
-}
-
-button{
-    background:#25D366;
-    color:white;
-    border:none;
-    padding:15px;
-    font-size:16px;
-    font-weight:bold;
-    border-radius:8px;
-    cursor:pointer;
-    transition:0.2s;
-}
-
-button:hover{
-    opacity:0.9;
-    transform:translateY(-2px);
-}
-
-.form-note{
-    color:#94a3b8;
-    font-size:13px;
-    text-align:center;
-    margin-top:5px;
-}
-
-/* FOOTER */
-
-footer{
-    text-align:center;
-    padding:40px 20px;
-    background:#020617;
-}
-
-.footer-contact{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:35px;
-    margin-bottom:18px;
-}
-
-.contact-link{
-    color:white;
-    text-decoration:none;
-    font-weight:600;
-}
-
-.whatsapp-link{
-    color:#25D366;
-    text-decoration:none;
-    font-weight:600;
-}
-
-.footer-text{
-    color:#cbd5e1;
-    font-size:15px;
-}
-
-/* MOBILE */
-
-@media(max-width:600px){
-
-    .hero{
-        min-height:100vh;
-        padding:30px 15px;
-    }
-
-    .logo{
-        width:230px;
-    }
-
-    .notice{
-        padding:20px;
-    }
-
-    .section{
-        padding:60px 15px;
-    }
-
-    .footer-contact{
-        flex-direction:column;
-        gap:12px;
-    }
-
-}
-
-</style>
+<title>Pineapple Automation | Industrial Automation, SPM &amp; Custom Machine Engineering</title>
+<meta name="description" content="Pineapple Automation provides Special Purpose Machine (SPM) manufacturing, industrial automation, fixture design, CAD engineering and custom machine development for manufacturers.">
+<link rel="canonical" href="https://pineappleauto.in/">
+<link rel="icon" type="image/png" href="pineapple-logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pineapple Automation">
+<meta property="og:title" content="Pineapple Automation | Industrial Automation &amp; Engineering">
+<meta property="og:description" content="Special Purpose Machines, industrial automation, fixtures, CAD engineering and custom machine development.">
+<meta property="og:url" content="https://pineappleauto.in/">
+<meta property="og:image" content="https://pineappleauto.in/pineapple-logo.png">
+<meta name="theme-color" content="#080B12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Pineapple Automation","url":"https://pineappleauto.in/","logo":"https://pineappleauto.in/pineapple-logo.png","email":"info@pineappleauto.in","telephone":"+91 97122 10014","description":"Industrial automation and engineering solutions: SPM manufacturing, fixture design, CAD engineering and custom machine development."}</script>
 </head>
-
 <body>
-
-
-<!-- HERO -->
-
-<section class="hero">
-
-    <img
-        src="pineapple-logo.png"
-        alt="Pineapple Automation Logo"
-        class="logo"
-    >
-
-    <h1>Pineapple Automation</h1>
-
-    <p class="tagline">
-        Engineering Innovation • Industrial Automation • Custom Machine Solutions
-    </p>
-
-    <div class="notice">
-
-        <h3>🚧 Website Under Construction</h3>
-
-        <br>
-
-        <p>
-            Our full website is currently being developed.
-            For quotations, project discussions, engineering consultancy,
-            machine design, industrial automation, fixture development
-            and manufacturing inquiries, please contact us directly.
-        </p>
-
-    </div>
-
-    <div class="buttons">
-
-        <a
-            class="btn whatsapp"
-            href="https://wa.me/919712210014"
-            target="_blank"
-        >
-            💬 WhatsApp Us
-        </a>
-
-        <a
-            class="btn email"
-            href="mailto:info@pineappleauto.in"
-        >
-            ✉ Email Us
-        </a>
-
-    </div>
-
-</section>
-
-
-<!-- SERVICES -->
-
-<section class="section">
-
-    <h2>Our Services</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>⚙️ SPM Manufacturing</h3>
-            <p>
-                Custom Special Purpose Machines designed
-                for specific industrial applications.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🤖 Industrial Automation</h3>
-            <p>
-                Automation solutions designed to improve
-                productivity, efficiency and reliability.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>📐 CAD Engineering</h3>
-            <p>
-                3D CAD modelling, engineering drawings
-                and detailed design support.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🔧 Fixture Design</h3>
-            <p>
-                Welding, assembly, inspection and
-                production fixture development.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🏭 Machine Development</h3>
-            <p>
-                Custom machine design, development
-                and manufacturing solutions.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>📋 Engineering Consultancy</h3>
-            <p>
-                Concept development, feasibility studies
-                and engineering consultation.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ABOUT -->
-
-<section class="section">
-
-    <div class="about">
-
-        <h2>About Pineapple Automation</h2>
-
-        <p>
-            Pineapple Automation provides engineering, automation
-            and custom machine development solutions for manufacturing
-            industries. We specialize in designing innovative systems
-            that improve productivity, quality and operational efficiency.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- INQUIRY FORM -->
-
-<section class="section">
-
-    <h2>Send Us an Inquiry</h2>
-
-    <form
-        action="https://formsubmit.co/info@pineappleauto.in"
-        method="POST"
-    >
-
-        <!-- FormSubmit Settings -->
-
-        <input
-            type="hidden"
-            name="_subject"
-            value="New Inquiry - Pineapple Automation"
-        >
-
-        <input
-            type="hidden"
-            name="_captcha"
-            value="true"
-        >
-
-        <input
-            type="hidden"
-            name="_template"
-            value="table"
-        >
-
-        <!-- Name -->
-
-        <input
-            type="text"
-            name="name"
-            placeholder="Your Name"
-            pattern="[A-Za-zÀ-ÿ .'-]{2,50}"
-            title="Please enter a valid name"
-            required
-        >
-
-        <!-- Company -->
-
-        <input
-            type="text"
-            name="company"
-            placeholder="Company Name"
-        >
-
-        <!-- Email -->
-
-        <input
-            type="email"
-            name="email"
-            placeholder="Email Address"
-            required
-        >
-
-        <!-- Phone -->
-
-        <input
-            type="tel"
-            name="phone"
-            placeholder="Mobile Number"
-            pattern="^(\+91[\s-]?)?[6-9][0-9]{9}$"
-            title="Enter a valid 10-digit Indian mobile number, e.g. 9712210014 or +919712210014"
-            required
-        >
-
-        <!-- Service -->
-
-        <select
-            name="service"
-            required
-        >
-
-            <option value="">
-                Select Service
-            </option>
-
-            <option>
-                SPM Manufacturing
-            </option>
-
-            <option>
-                Industrial Automation
-            </option>
-
-            <option>
-                Fixture Design
-            </option>
-
-            <option>
-                CAD Engineering
-            </option>
-
-            <option>
-                Machine Development
-            </option>
-
-            <option>
-                Engineering Consultancy
-            </option>
-
-            <option>
-                Other
-            </option>
-
-        </select>
-
-        <!-- Message -->
-
-        <textarea
-            name="message"
-            placeholder="Describe your requirement or project..."
-            required
-        ></textarea>
-
-        <button type="submit">
-            Send Inquiry
-        </button>
-
-        <p class="form-note">
-            We will only use your contact details to respond to your inquiry.
-        </p>
-
-    </form>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-
-    <div class="footer-contact">
-
-        <a
-            class="contact-link"
-            href="tel:+919712210014"
-        >
-            📞 +91 97122 10014
-        </a>
-
-        <a
-            class="whatsapp-link"
-            href="https://wa.me/919712210014"
-            target="_blank"
-        >
-            💬 WhatsApp
-        </a>
-
-        <a
-            class="contact-link"
-            href="mailto:info@pineappleauto.in"
-        >
-            📧 info@pineappleauto.in
-        </a>
-
-    </div>
-
-    <p class="footer-text">
-        🌍 Available Virtually Worldwide • Let's Connect and Explore
-    </p>
-
-</footer>
-
-
+<header id="nav"><div class="wrap">
+ <a href="#home" aria-label="Pineapple Automation home"><img src="pineapple-logo.png" alt="Pineapple Automation logo"></a>
+ <button id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="links">☰</button>
+ <ul id="links">
+  <li><a href="#home" class="on">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li>
+  <li><a href="#solutions">Solutions</a></li><li><a href="#portfolio">Engineering Portfolio</a></li><li><a href="#contact">Contact</a></li>
+  <li><a href="#contact" class="btn">Get a Quote</a></li>
+ </ul>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+ <p class="eyebrow">Industrial Automation &amp; Engineering</p>
+ <h1>Engineering Intelligent Solutions for <span>Modern Manufacturing.</span></h1>
+ <p>Pineapple Automation delivers innovative industrial automation, custom machinery, precision engineering and manufacturing solutions designed to improve productivity and operational efficiency.</p>
+ <div class="cta"><a class="btn" href="#solutions">Explore Our Solutions</a><a class="btn ghost" href="#contact">Discuss Your Project</a></div>
+ <div class="tags"><span><b>01</b>SPM</span><span><b>02</b>Automation</span><span><b>03</b>CAD</span><span><b>04</b>Fixtures</span><span><b>05</b>Custom Machines</span><span><b>06</b>Consultancy</span></div>
+</div></section>
+
+<section id="about"><div class="wrap two">
+ <div class="rv"><p class="eyebrow">About Us</p><h2>Engineering Ideas Into Industrial Reality.</h2>
+ <p class="lead" style="margin-bottom:16px">Pineapple Automation provides engineering, automation and custom machine development solutions for manufacturing industries. We design systems around the application: the part, the process and the production goal.</p>
+ <p class="lead" style="margin-bottom:0">Our focus spans industrial automation, special purpose machines, fixture development, CAD engineering and engineering consultancy, supporting automotive, OEM, Tier-1 and general manufacturing needs, locally and internationally.</p></div>
+ <div class="panel rv"><p class="eyebrow">Capability Focus</p>
+  <div class="grid" style="grid-template-columns:1fr 1fr;gap:14px">
+   <div class="sol"><h3>Design</h3><p>3D CAD and engineering drawings</p></div><div class="sol"><h3>Machines</h3><p>SPMs and custom equipment</p></div>
+   <div class="sol"><h3>Automation</h3><p>Semi and fully automated systems</p></div><div class="sol"><h3>Tooling</h3><p>Production fixtures</p></div>
+  </div></div>
+</div></section>
+
+<section id="services" class="alt"><div class="wrap">
+ <p class="eyebrow">Services</p><h2>Engineering Services Built Around Your Application</h2>
+ <p class="lead">Six core capabilities, from first concept to a machine on your shop floor.</p>
+ <div class="grid">
+  <article class="card rv"><div class="bp">01</div><div class="in"><h3>SPM Manufacturing</h3><p>Special Purpose Machines designed for a specific operation or component.</p>
+   <button class="more" aria-expanded="false">Learn More</button><div class="det"><p><b>Applications:</b> dedicated assembly, pressing, drilling, tapping, marking, testing and handling operations.</p><p><b>Potential benefits:</b> repeatable process, reduced manual effort and a machine matched to your part. Outcomes depend on the application.</p><p><a href="#contact" data-svc="SPM Manufacturing">Enquire about SPMs →</a></p></div></div></article>
+  <article class="card rv"><div class="bp">02</div><div class="in"><h3>Industrial Automation</h3><p>Automation to improve productivity, consistency and reliability.</p>
+   <button class="more" aria-expanded="false">Learn More</button><div class="det"><p><b>Applications:</b> production and assembly automation, material handling, inspection and process integration.</p><p><b>Potential benefits:</b> lower dependence on manual operations and more consistent cycles, evaluated per project.</p><p><a href="#contact" data-svc="Industrial Automation">Enquire about automation →</a></p></div></div></article>
+  <article class="card rv"><div class="bp">03</div><div class="in"><h3>CAD Engineering</h3><p>3D modelling, engineering drawings and detailed design support.</p>
+   <button class="more" aria-expanded="false">Learn More</button><div class="det"><p><b>Applications:</b> part and assembly modelling, manufacturing drawings, design review and reverse engineering support.</p><p><b>Potential benefits:</b> clear documentation that supports quoting, manufacturing and maintenance.</p><p><a href="#contact" data-svc="CAD Engineering">Enquire about CAD →</a></p></div></div></article>
+  <article class="card rv"><div class="bp">04</div><div class="in"><h3>Fixture Design</h3><p>Welding, assembly, inspection and production fixtures.</p>
+   <button class="more" aria-expanded="false">Learn More</button><div class="det"><p><b>Applications:</b> locating and clamping for welding, machining, assembly and checking operations.</p><p><b>Potential benefits:</b> repeatable part positioning and easier operator handling.</p><p><a href="#contact" data-svc="Fixture Design">Enquire about fixtures →</a></p></div></div></article>
+  <article class="card rv"><div class="bp">05</div><div class="in"><h3>Custom Machine Development</h3><p>Machine design, development and manufacturing for unique requirements.</p>
+   <button class="more" aria-expanded="false">Learn More</button><div class="det"><p><b>Applications:</b> processes where no standard machine fits: new products, unusual parts or specialised sequences.</p><p><b>Potential benefits:</b> equipment specified around your process rather than adapted to it.</p><p><a href="#contact" data-svc="Machine Development">Enquire about custom machines →</a></p></div></div></article>
+  <article class="card rv"><div class="bp">06</div><div class="in"><h3>Engineering Consultancy</h3><p>Concept development, feasibility studies and technical consultation.</p>
+   <button class="more" aria-expanded="false">Learn More</button><div class="det"><p><b>Applications:</b> evaluating whether and how to automate, concept options and specification support.</p><p><b>Potential benefits:</b> a clearer requirement before investing in build.</p><p><a href="#contact" data-svc="Engineering Consultancy">Request consultancy →</a></p></div></div></article>
+ </div>
+</div></section>
+
+<section id="solutions"><div class="wrap">
+ <p class="eyebrow">Industrial Solutions</p><h2>Problems We Can Help You Solve</h2>
+ <p class="lead">These are solution capabilities and areas of engineering interest, not a list of completed projects.</p>
+ <div class="grid" id="solgrid"></div>
+</div></section>
+
+<section id="tools" class="alt"><div class="wrap">
+ <p class="eyebrow">Engineering Tools</p><h2>Define Your Requirement Before You Call</h2>
+ <p class="lead">Four guided tools that turn your idea into a structured brief. Nothing here is a quotation.</p>
+ <div class="tabs" role="tablist">
+  <button class="on" data-t="t1">Machine Configurator</button><button data-t="t2">Cost Estimator</button><button data-t="t3">Solution Finder</button><button data-t="t4">Inquiry Builder</button>
+ </div>
+ <div class="panel tp on" id="t1"><h3 style="margin-bottom:20px">Configure Your Machine Requirements.</h3><div id="w-conf"></div></div>
+ <div class="panel tp" id="t2"><h3 style="margin-bottom:6px">Preliminary Project Estimator</h3><p class="note" style="margin:0 0 20px">Indicative complexity assessment only. Not an official quotation.</p>
+  <form id="est" class="fg">
+   <div><label for="e1">Machine category</label><select id="e1"><option value="1">Fixture / tooling</option><option value="2">Standalone SPM</option><option value="3" selected>Automated assembly or test machine</option><option value="4">Integrated automation line</option></select></div>
+   <div><label for="e2">Automation complexity</label><select id="e2"><option value="0">Manual-assisted</option><option value="1" selected>Semi-automatic</option><option value="3">Fully automatic</option></select></div>
+   <div><label for="e3">Number of operations</label><input id="e3" type="number" min="1" max="50" value="3"></div>
+   <div><label for="e4">Production capacity</label><select id="e4"><option value="0">Prototype / low volume</option><option value="1" selected>Medium volume</option><option value="2">High volume continuous</option></select></div>
+   <div class="full chk"><label style="margin-bottom:10px">Special components</label><label><input type="checkbox" name="sp"> Robot</label><label><input type="checkbox" name="sp"> Vision system</label><label><input type="checkbox" name="sp"> PLC / HMI</label><label><input type="checkbox" name="sp"> Servo drives</label><label><input type="checkbox" name="sp"> Hydraulics</label><label><input type="checkbox" name="sp"> Safety systems</label></div>
+   <div class="full"><label for="e5">Additional requirements (optional)</label><textarea id="e5" style="min-height:80px"></textarea></div>
+   <div class="full"><button class="btn" type="submit">Assess Complexity</button></div>
+  </form><div id="est-out"></div></div>
+ <div class="panel tp" id="t3"><h3 style="margin-bottom:20px">Automation Solution Finder</h3><div id="w-find"></div></div>
+ <div class="panel tp" id="t4"><h3 style="margin-bottom:20px">Project Inquiry Builder</h3><div id="w-build"></div></div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+ <p class="eyebrow">Engineering Portfolio</p><h2>Engineering Showcase</h2>
+ <p class="lead">Browse by category. Tiles marked as placeholders are illustrative and should be replaced with real project photos or CAD renders.</p>
+ <div class="filters" id="filters"></div><div class="grid" id="pgrid"></div>
+ <p class="note">Interactive 3D model viewer: not included in this build. See the notes provided with the files.</p>
+</div></section>
+<dialog id="dlg"><small class="eyebrow" id="d-c"></small><h3 id="d-t"></h3><p id="d-d"></p><p style="font-size:.85rem">Placeholder entry. Replace with the real project image, specification and description.</p><div class="row"><a class="btn" href="#contact" id="d-q">Request similar project</a><button class="btn ghost" id="d-x">Close</button></div></dialog>
+
+<section id="why" class="alt"><div class="wrap">
+ <p class="eyebrow">Why Pineapple Automation</p><h2>An Engineering Partner, Not Just a Supplier</h2><div class="grid" id="whygrid" style="margin-top:36px"></div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <p class="eyebrow">Engineering Process</p><h2>From Requirement to Handover</h2><div class="proc rv" id="proc" style="margin-top:44px"></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap two" style="align-items:start">
+ <div><p class="eyebrow">Contact</p><h2>Have an Engineering Challenge? Let's Build the Solution.</h2>
+  <p class="lead" style="margin-bottom:24px">Tell us about the part, the process and the goal. We will respond to discuss feasibility and next steps.</p>
+  <p><a href="tel:+919712210014">📞 +91 97122 10014</a></p><p><a href="https://wa.me/919712210014" target="_blank" rel="noopener">💬 WhatsApp</a></p><p><a href="mailto:info@pineappleauto.in">✉ info@pineappleauto.in</a></p></div>
+ <form class="panel fg" id="inq" action="https://formsubmit.co/info@pineappleauto.in" method="POST" enctype="multipart/form-data">
+  <input type="hidden" name="_subject" value="New Inquiry - Pineapple Automation"><input type="hidden" name="_captcha" value="true"><input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <div><label for="f1">Name *</label><input id="f1" name="name" required pattern="[A-Za-zÀ-ÿ .'-]{2,50}" title="Please enter a valid name"></div>
+  <div><label for="f2">Company</label><input id="f2" name="company"></div>
+  <div><label for="f3">Email *</label><input id="f3" type="email" name="email" required></div>
+  <div><label for="f4">Phone *</label><input id="f4" type="tel" name="phone" required pattern="^(\+91[\s\-]?)?[6-9][0-9]{9}$" title="Enter a valid 10-digit Indian mobile number, e.g. 9712210014 or +919712210014"></div>
+  <div><label for="f5">Industry</label><select id="f5" name="industry"><option value="">Select</option><option>Automotive</option><option>Electrical &amp; Electronics</option><option>Packaging</option><option>General Manufacturing</option><option>Heavy Engineering</option><option>Other</option></select></div>
+  <div><label for="service">Required service *</label><select id="service" name="service" required><option value="">Select</option><option>SPM Manufacturing</option><option>Industrial Automation</option><option>CAD Engineering</option><option>Fixture Design</option><option>Machine Development</option><option>Engineering Consultancy</option><option>Other</option></select></div>
+  <div class="full"><label for="message">Project description *</label><textarea id="message" name="message" required></textarea></div>
+  <div class="full"><label for="f6">Attachment (drawing, photo, optional)</label><input id="f6" type="file" name="attachment"></div>
+  <div class="full"><button class="btn" type="submit">Submit Inquiry</button><p class="note" style="margin-top:10px">We use your details only to respond to your inquiry.</p></div>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="fl">
+ <img src="pineapple-logo.png" alt="Pineapple Automation" style="height:44px" loading="lazy">
+ <a href="tel:+919712210014">📞 +91 97122 10014</a><a href="https://wa.me/919712210014" target="_blank" rel="noopener">💬 WhatsApp</a><a href="mailto:info@pineappleauto.in">✉ info@pineappleauto.in</a>
+</div><p class="copy">© Pineapple Automation. Industrial automation and engineering solutions. Available virtually worldwide.</p></div></footer>
+<a class="wa-fab" href="https://wa.me/919712210014" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<script src="js/main.js" defer></script>
 </body>
 </html>
